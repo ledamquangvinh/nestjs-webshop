@@ -9,4 +9,7 @@ export class UpdateProductDTO{
   
     @IsString()
     description: string;
+
+    @IsString()
+    image: string;
 }
